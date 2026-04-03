@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Rivera Homebuilders — Birmingham Alabama's trusted home construction and renovation contractor. Licensed, insured, free estimates."/>
+  <title>Rivera Homebuilders | Birmingham, AL</title>
+ 
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PF1N9GT32Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PF1N9GT32Y');
+</script>
+ 
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
+  <link rel="stylesheet" href="css/forms.css"/>
+</head>
+<body>
+ 
+<!-- ─── NAVIGATION ─── -->
+<nav>
+  <a class="nav-logo" href="index.html">Rivera <span>Homebuilders</span></a>
+  <ul class="nav-links">
+    <li><a href="pages/services.html">Services</a></li>
+    <li><a href="pages/about.html">About</a></li>
+    <li><a href="pages/gallery.html">Gallery</a></li>
+    <li><a href="pages/contact.html">Contact</a></li>
+    <li><a href="pages/quote.html" class="nav-cta">Free Quote</a></li>
+  </ul>
+  <div class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="pages/services.html">Services</a>
+  <a href="pages/about.html">About</a>
+  <a href="pages/gallery.html">Gallery</a>
+  <a href="pages/contact.html">Contact</a>
+  <a href="pages/quote.html">Get a Free Quote →</a>
+</div>
+ 
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-left">
+    <div class="hero-badge fade-up">Birmingham's Trusted Homebuilders</div>
+    <h1 class="fade-up-2">Built Right.<br><em>Built to Last.</em></h1>
+    <p class="hero-sub fade-up-3">Rivera Homebuilders delivers expert home construction, renovations, and contracting across the Birmingham metro area. Licensed, insured, and backed by a satisfaction guarantee.</p>
+    <div class="hero-actions fade-up-4">
+      <a href="pages/quote.html" class="btn-primary">Get a Free Estimate</a>
+      <a href="tel:+12053334567" class="btn-secondary">📞 (205) 333-4567</a>
+    </div>
+    <div class="hero-trust fade-up-4">
+      <div class="trust-item"><strong>15+</strong>Years Experience</div>
+      <div class="trust-item"><strong>500+</strong>Projects Completed</div>
+      <div class="trust-item"><strong>100%</strong>Licensed &amp; Insured</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card fade-up-2">
+      <h3>Request a Free Quote</h3>
+      <p>We'll respond within 24 hours — no obligation.</p>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="h-name" placeholder="Your full name" required/>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="h-email" placeholder="you@email.com" required/>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="h-phone" placeholder="(205) 000-0000"/>
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select id="h-service">
+          <option value="">Select a service…</option>
+          <option>New Home Construction</option>
+          <option>Home Renovation</option>
+          <option>Kitchen Remodeling</option>
+          <option>Bathroom Remodeling</option>
+          <option>Room Addition</option>
+          <option>Deck / Patio</option>
+          <option>Roofing</option>
+          <option>Siding</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Project Details</label>
+        <textarea id="h-message" placeholder="Tell us a bit about your project…"></textarea>
+      </div>
+      <p class="form-privacy">🔒 Your information is encrypted and never sold.</p>
+      <button class="submit-btn" onclick="submitHeroForm()">Send My Free Quote Request</button>
+      <div id="hero-form-status" class="form-status"></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── SERVICES ─── -->
+<section id="services">
+  <span class="section-label">What We Do</span>
+  <h2 class="section-title">Full-Service Contracting<br>From Foundation to Finish</h2>
+  <p class="section-sub">Whether you're building from scratch or transforming an existing space, Rivera Homebuilders has the expertise to deliver quality results.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>New Home Construction</h3>
+      <p>Custom-built homes designed around your vision — built to Alabama code with premium materials.</p>
+      <ul class="service-list">
+        <li>Custom floor plans</li><li>Energy-efficient builds</li><li>Full permits &amp; inspections</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔨</div>
+      <h3>Home Renovations</h3>
+      <p>Full or partial home remodels that breathe new life into your space.</p>
+      <ul class="service-list">
+        <li>Open floor plan conversions</li><li>Room additions</li><li>Interior &amp; exterior updates</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🍳</div>
+      <h3>Kitchen Remodeling</h3>
+      <p>Transform your kitchen with beautiful cabinetry, countertops, and modern finishes.</p>
+      <ul class="service-list">
+        <li>Cabinets &amp; countertops</li><li>Tile &amp; flooring</li><li>Lighting &amp; backsplash</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚿</div>
+      <h3>Bathroom Remodeling</h3>
+      <p>Upgrade with custom showers, modern fixtures, and elegant tile work.</p>
+      <ul class="service-list">
+        <li>Master &amp; guest baths</li><li>Shower &amp; tub upgrades</li><li>Vanity &amp; fixture installs</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Decks &amp; Outdoor Spaces</h3>
+      <p>Custom decks, patios, and screened porches built to last Birmingham's climate.</p>
+      <ul class="service-list">
+        <li>Wood &amp; composite decking</li><li>Screened-in porches</li><li>Covered patios</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏗️</div>
+      <h3>Roofing &amp; Siding</h3>
+      <p>Expert roofing installation and durable siding that stands up to Alabama weather.</p>
+      <ul class="service-list">
+        <li>Roof replacement &amp; repair</li><li>Vinyl &amp; fiber cement siding</li><li>Storm damage restoration</li>
+      </ul>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── PROCESS ─── -->
+<section id="process">
+  <span class="section-label">How It Works</span>
+  <h2 class="section-title">Our Simple 4-Step Process</h2>
+  <p class="section-sub">Clear communication and expert craftsmanship at every stage — no surprises.</p>
+  <div class="process-steps">
+    <div class="step"><h4>Free Consultation</h4><p>We visit your home, listen to your needs, and ask the right questions to fully understand your project.</p></div>
+    <div class="step"><h4>Detailed Estimate</h4><p>A clear, itemized written estimate — no hidden fees. You know the full cost before we start.</p></div>
+    <div class="step"><h4>Expert Build</h4><p>Our licensed crew works on schedule, keeps you updated, and maintains a clean job site daily.</p></div>
+    <div class="step"><h4>Final Walkthrough</h4><p>We walk through every detail together before closing out. We don't call it done until you do.</p></div>
+  </div>
+</section>
+ 
+<!-- ─── WHY US ─── -->
+<section id="why">
+  <div class="why-grid">
+    <div class="why-visual">
+      <div class="why-stat"><div class="why-stat-num">15+</div><div class="why-stat-label">Years Serving Birmingham</div><div class="why-stat-note">Jefferson, Shelby &amp; surrounding counties</div></div>
+      <div class="why-stat"><div class="why-stat-num">500+</div><div class="why-stat-label">Projects Completed</div><div class="why-stat-note">Kitchens, bathrooms, additions &amp; new builds</div></div>
+      <div class="why-stat"><div class="why-stat-num">4.9★</div><div class="why-stat-label">Average Customer Rating</div><div class="why-stat-note">Across Google &amp; Facebook reviews</div></div>
+    </div>
+    <div>
+      <span class="section-label">Why Rivera Homebuilders</span>
+      <h2 class="section-title">The Birmingham Builder<br>You Can Trust</h2>
+      <div class="why-items">
+        <div class="why-item"><div class="why-check">✓</div><div class="why-item-text"><h4>Licensed &amp; Fully Insured</h4><p>Alabama Home Builders License holder with full general liability, workers' comp, and auto coverage.</p></div></div>
+        <div class="why-item"><div class="why-check">✓</div><div class="why-item-text"><h4>Transparent, Honest Pricing</h4><p>Every estimate is itemized and in writing. We price by the job — no surprises when the bill arrives.</p></div></div>
+        <div class="why-item"><div class="why-check">✓</div><div class="why-item-text"><h4>We Communicate &amp; Show Up</h4><p>We answer the phone, show up on time, and keep your project on track without you having to chase us.</p></div></div>
+        <div class="why-item"><div class="why-check">✓</div><div class="why-item-text"><h4>1-Year Workmanship Guarantee</h4><p>Every project is backed by our written guarantee. If something isn't right, we make it right.</p></div></div>
+        <div class="why-item"><div class="why-check">✓</div><div class="why-item-text"><h4>Local, Family-Owned Business</h4><p>Rivera Homebuilders is rooted in Birmingham. Our community reputation matters deeply to us.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── REVIEWS ─── -->
+<section id="reviews">
+  <span class="section-label">Customer Reviews</span>
+  <h2 class="section-title">What Birmingham Homeowners Say</h2>
+  <p class="section-sub">Our work speaks for itself — but we'll let our customers do the talking.</p>
+  <div class="reviews-grid">
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"Rivera Homebuilders completely renovated our kitchen and we couldn't be happier. On time, on budget, and cleaned up every single day."</p><div class="reviewer">Maria T.</div><div class="reviewer-loc">Hoover, AL</div></div>
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"They built our deck and screened porch in three weeks. The quality is outstanding and they communicated with us every step of the way."</p><div class="reviewer">James &amp; Lori P.</div><div class="reviewer-loc">Vestavia Hills, AL</div></div>
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"We had a full bathroom remodel and the results are stunning. The estimate matched the final bill exactly. Highly recommend."</p><div class="reviewer">DeShawn M.</div><div class="reviewer-loc">Birmingham, AL</div></div>
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"From the initial estimate to the final walkthrough, everything was handled perfectly. They noticed a few things and addressed them at no extra charge."</p><div class="reviewer">Sandra K.</div><div class="reviewer-loc">Pelham, AL</div></div>
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"Professional, affordable, and honest. They replaced our siding and roof in the same week. The house looks brand new."</p><div class="reviewer">Robert F.</div><div class="reviewer-loc">Homewood, AL</div></div>
+    <div class="review-card"><div class="stars">★★★★★</div><p class="review-text">"I've used three other contractors and Rivera is in a completely different league. Responsive, clean work, and they finish on time."</p><div class="reviewer">Angela W.</div><div class="reviewer-loc">Mountain Brook, AL</div></div>
+  </div>
+</section>
+ 
+<!-- ─── SERVICE AREAS ─── -->
+<section id="areas">
+  <span class="section-label">Service Areas</span>
+  <h2 class="section-title">Serving the Greater<br>Birmingham Area</h2>
+  <p class="section-sub">We work throughout Jefferson and Shelby counties. Not sure if we cover your area? Just give us a call.</p>
+  <div class="areas-list">
+    <span class="area-tag">Birmingham</span><span class="area-tag">Bessemer</span><span class="area-tag">Hoover</span>
+    <span class="area-tag">Vestavia Hills</span><span class="area-tag">Mountain Brook</span><span class="area-tag">Homewood</span>
+    <span class="area-tag">Pelham</span><span class="area-tag">Alabaster</span><span class="area-tag">Helena</span>
+    <span class="area-tag">Trussville</span><span class="area-tag">Chelsea</span><span class="area-tag">Calera</span>
+    <span class="area-tag">Center Point</span><span class="area-tag">Fultondale</span><span class="area-tag">Gardendale</span>
+    <span class="area-tag">Irondale</span>
+  </div>
+</section>
+ 
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <span class="section-label">Contact Us</span>
+  <h2 class="section-title">Ready to Start Your Project?</h2>
+  <p class="section-sub">Reach out for a no-obligation estimate. We typically respond within one business day.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-detail"><div class="contact-icon">📞</div><div class="contact-detail-text"><h4>Phone</h4><a href="tel:+12053334567">(205) 333-4567</a></div></div>
+      <div class="contact-detail"><div class="contact-icon">✉️</div><div class="contact-detail-text"><h4>Email</h4><a href="mailto:info@riverahomebuilders.com">info@riverahomebuilders.com</a></div></div>
+      <div class="contact-detail"><div class="contact-icon">📍</div><div class="contact-detail-text"><h4>Location</h4><p>Birmingham, AL — Jefferson &amp; Shelby Counties</p></div></div>
+      <div class="contact-detail"><div class="contact-icon">🕐</div><div class="contact-detail-text"><h4>Hours</h4><p>Mon–Fri: 7:00 AM – 5:00 PM<br>Sat: By Appointment</p></div></div>
+      <div class="contact-detail"><div class="contact-icon">🔒</div><div class="contact-detail-text"><h4>Your Privacy Matters</h4><p>All submissions are encrypted. We never sell or share your personal data.</p></div></div>
+    </div>
+    <div class="contact-form">
+      <div class="contact-row">
+        <div class="form-group"><label>First Name</label><input type="text" id="c-first" placeholder="First name" required/></div>
+        <div class="form-group"><label>Last Name</label><input type="text" id="c-last" placeholder="Last name"/></div>
+      </div>
+      <div class="form-group"><label>Email Address</label><input type="email" id="c-email" placeholder="you@email.com" required/></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" id="c-phone" placeholder="(205) 000-0000"/></div>
+      <div class="form-group"><label>Service Needed</label>
+        <select id="c-service">
+          <option value="">Select a service…</option>
+          <option>New Home Construction</option><option>Home Renovation</option>
+          <option>Kitchen Remodeling</option><option>Bathroom Remodeling</option>
+          <option>Room Addition</option><option>Deck / Patio</option>
+          <option>Roofing</option><option>Siding</option><option>Other</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Project Description</label><textarea id="c-message" placeholder="Describe your project, timeline, or any questions…"></textarea></div>
+      <p class="form-privacy">🔒 Encrypted &amp; secure. Your info is never sold or shared.</p>
+      <button class="submit-btn" onclick="submitContactForm()">Send Message to Rivera Homebuilders</button>
+      <div id="contact-status" class="form-status"></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="footer-logo" href="index.html">Rivera <span>Homebuilders</span></a>
+      <p>Birmingham's trusted home construction and renovation contractor. Licensed, insured, and committed to quality craftsmanship.</p>
+    </div>
+    <div class="footer-links"><h5>Services</h5><ul>
+      <li><a href="pages/services.html">New Home Construction</a></li>
+      <li><a href="pages/services.html">Kitchen Remodeling</a></li>
+      <li><a href="pages/services.html">Bathroom Remodeling</a></li>
+      <li><a href="pages/services.html">Decks &amp; Outdoor</a></li>
+      <li><a href="pages/services.html">Roofing &amp; Siding</a></li>
+    </ul></div>
+    <div class="footer-links"><h5>Company</h5><ul>
+      <li><a href="pages/about.html">About Us</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#areas">Service Areas</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-links"><h5>Contact</h5><ul>
+      <li><a href="tel:+12053334567">(205) 333-4567</a></li>
+      <li><a href="mailto:info@riverahomebuilders.com">info@riverahomebuilders.com</a></li>
+      <li><a href="#areas">Birmingham, AL Area</a></li>
+      <li><a href="pages/quote.html">Free Estimate</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Rivera Homebuilders LLC. All rights reserved. Birmingham, Alabama.</p>
+    <span class="license-badge">Alabama Home Builders License Holder · Fully Insured</span>
+  </div>
+</footer>
+ 
+<script src="js/nav.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/analytics.js"></script>
+</body>
+</html>

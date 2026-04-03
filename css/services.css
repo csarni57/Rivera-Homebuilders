@@ -1,0 +1,63 @@
+/* ─── SERVICES DETAIL GRID ─── */
+.services-detail { background: var(--white); }
+
+.services-full-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.service-full-card {
+  border: 1px solid var(--light-border);
+  border-radius: 14px; padding: 2.25rem;
+  transition: box-shadow 0.25s, border-color 0.25s, transform 0.2s;
+}
+.service-full-card:hover {
+  box-shadow: 0 16px 48px rgba(15,31,56,0.09);
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+
+.service-full-card .service-icon {
+  width: 56px; height: 56px;
+  background: rgba(193,68,14,0.09);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; margin-bottom: 1.25rem;
+}
+
+.service-full-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem; margin-bottom: 0.75rem; color: var(--navy);
+}
+.service-full-card > p { color: var(--mid); font-size: 0.92rem; line-height: 1.7; margin-bottom: 1rem; }
+
+.service-sub-list { list-style: none; margin-top: 0.5rem; border-top: 1px solid var(--light-border); padding-top: 1rem; }
+.service-sub-list li {
+  color: var(--mid); font-size: 0.875rem;
+  padding: 0.3rem 0; display: flex; align-items: center; gap: 0.5rem;
+}
+.service-sub-list li::before { content: '⬥'; color: var(--rust); font-size: 0.6rem; flex-shrink: 0; }
+
+.service-cta-link {
+  display: inline-block; margin-top: 1.25rem;
+  color: var(--rust); font-weight: 600; font-size: 0.88rem;
+  text-decoration: none; letter-spacing: 0.02em;
+  transition: gap 0.2s;
+}
+.service-cta-link:hover { color: #a33a0c; }
+.service-cta-link::after { content: ' →'; }
+
+/* ─── SERVICES CTA STRIP ─── */
+.services-cta-strip {
+  background: var(--navy);
+  padding: 4rem 7%;
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; gap: 2rem;
+}
+.services-cta-strip h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  color: var(--white); max-width: 550px;
+}
+.services-cta-strip h2 span { color: var(--gold); }

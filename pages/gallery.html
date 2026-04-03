@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Rivera Homebuilders project gallery — see our work across Birmingham, Alabama."/>
+  <title>Gallery | Rivera Homebuilders</title>
+  
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PF1N9GT32Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PF1N9GT32Y');
+</script>
+
+  <link rel="stylesheet" href="../css/main.css"/>
+  <style>
+    .gallery-section { background: var(--white); }
+    .gallery-filters {
+      display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.5rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 1.1rem; border-radius: 20px; font-size: 0.875rem;
+      font-weight: 500; cursor: pointer; transition: all 0.2s;
+      border: 1px solid var(--light-border); background: var(--cream); color: var(--navy);
+      font-family: var(--font-body);
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--rust); color: var(--white); border-color: var(--rust);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .gallery-placeholder-card {
+      background: var(--cream);
+      border: 2px dashed var(--light-border);
+      border-radius: 12px; aspect-ratio: 4/3;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center; padding: 1.5rem;
+      cursor: pointer; transition: border-color 0.2s;
+    }
+    .gallery-placeholder-card:hover { border-color: var(--gold); }
+    .gallery-placeholder-card .ph-icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    .gallery-placeholder-card h4 { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.25rem; }
+    .gallery-placeholder-card p { color: var(--mid); font-size: 0.82rem; }
+    .gallery-notice {
+      background: rgba(212,168,83,0.08); border: 1px solid rgba(212,168,83,0.3);
+      border-radius: 10px; padding: 1.25rem 1.5rem; margin-bottom: 2.5rem;
+      display: flex; gap: 0.75rem; align-items: flex-start;
+    }
+    .gallery-notice p { color: var(--navy); font-size: 0.9rem; line-height: 1.6; }
+    .gallery-notice strong { color: var(--rust); }
+  </style>
+</head>
+<body>
+ 
+<nav>
+  <a class="nav-logo" href="../index.html">Rivera <span>Homebuilders</span></a>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="quote.html" class="nav-cta">Free Quote</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="quote.html">Get a Free Quote →</a>
+</div>
+ 
+<div class="page-hero">
+  <span class="section-label">Our Work</span>
+  <h1 class="section-title">Project Gallery</h1>
+  <p class="section-sub">A look at some of the homes and spaces we've built and transformed across the Birmingham area.</p>
+</div>
+ 
+<section class="gallery-section">
+  <div class="gallery-notice">
+    <span>📸</span>
+    <p><strong>To add your project photos:</strong> Replace the placeholder cards below with <code>&lt;img&gt;</code> tags pointing to your image files. Place photos in an <code>images/gallery/</code> folder in your project, then update the src paths here. Each card can include a category label for the filter buttons to work.</p>
+  </div>
+ 
+  <div class="gallery-filters">
+    <button class="filter-btn active">All Projects</button>
+    <button class="filter-btn">New Construction</button>
+    <button class="filter-btn">Kitchen</button>
+    <button class="filter-btn">Bathroom</button>
+    <button class="filter-btn">Decks</button>
+    <button class="filter-btn">Roofing &amp; Siding</button>
+  </div>
+ 
+  <div class="gallery-grid">
+    <div class="gallery-placeholder-card"><div class="ph-icon">🍳</div><h4>Kitchen Remodel</h4><p>Hoover, AL · 2024</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🚿</div><h4>Master Bathroom</h4><p>Vestavia Hills, AL · 2024</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🏠</div><h4>New Home Build</h4><p>Trussville, AL · 2024</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🌿</div><h4>Composite Deck</h4><p>Mountain Brook, AL · 2023</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🔨</div><h4>Full Home Renovation</h4><p>Birmingham, AL · 2023</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🏗️</div><h4>Roof Replacement</h4><p>Pelham, AL · 2023</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🍳</div><h4>Kitchen &amp; Dining Open</h4><p>Homewood, AL · 2023</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🛁</div><h4>Guest Bath Remodel</h4><p>Chelsea, AL · 2023</p></div>
+    <div class="gallery-placeholder-card"><div class="ph-icon">🪟</div><h4>Room Addition</h4><p>Alabaster, AL · 2022</p></div>
+  </div>
+</section>
+ 
+<!-- CTA -->
+<div style="background:var(--navy);padding:4rem 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2rem;">
+  <div>
+    <p style="color:var(--gold);font-size:0.75rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.5rem;">Ready to Start?</p>
+    <h2 style="font-family:var(--font-heading);font-size:clamp(1.5rem,3vw,2.25rem);color:var(--white);">Your project could be next.</h2>
+  </div>
+  <a href="quote.html" class="btn-primary">Get Your Free Estimate</a>
+</div>
+ 
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="footer-logo" href="../index.html">Rivera <span>Homebuilders</span></a>
+      <p>Birmingham's trusted home construction and renovation contractor.</p>
+    </div>
+    <div class="footer-links"><h5>Quick Links</h5><ul>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-links"><h5>Contact</h5><ul>
+      <li><a href="tel:+12053334567">(205) 333-4567</a></li>
+      <li><a href="mailto:info@riverahomebuilders.com">info@riverahomebuilders.com</a></li>
+      <li><a href="quote.html">Free Estimate</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Rivera Homebuilders LLC. All rights reserved. Birmingham, Alabama.</p>
+    <span class="license-badge">Alabama Home Builders License Holder · Fully Insured</span>
+  </div>
+</footer>
+ 
+<script src="../js/nav.js"></script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

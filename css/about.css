@@ -1,0 +1,105 @@
+/* ─── ABOUT STORY ─── */
+.about-story { background: var(--white); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: center;
+}
+
+.about-text p {
+  color: var(--mid); font-size: 0.975rem;
+  line-height: 1.8; margin-bottom: 1.25rem;
+}
+.about-text p:last-child { margin-bottom: 0; }
+.about-text strong { color: var(--navy); }
+
+.about-visual {
+  background: var(--cream);
+  border-radius: 16px; padding: 2.5rem;
+  border: 1px solid var(--light-border);
+}
+.about-visual-item {
+  display: flex; gap: 1rem; align-items: flex-start;
+  margin-bottom: 2rem;
+}
+.about-visual-item:last-child { margin-bottom: 0; }
+.about-num {
+  font-family: var(--font-heading);
+  font-size: 2.25rem; font-weight: 900;
+  color: var(--rust); line-height: 1; flex-shrink: 0; min-width: 80px;
+}
+.about-visual-item-text h4 { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.25rem; }
+.about-visual-item-text p { color: var(--mid); font-size: 0.85rem; line-height: 1.6; }
+
+/* ─── VALUES ─── */
+.about-values { background: var(--cream); }
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+.value-card {
+  background: var(--white);
+  border: 1px solid var(--light-border);
+  border-radius: 12px; padding: 2rem;
+  transition: box-shadow 0.25s, transform 0.2s;
+}
+.value-card:hover {
+  box-shadow: 0 10px 30px rgba(15,31,56,0.08);
+  transform: translateY(-3px);
+}
+.value-icon {
+  font-size: 2rem; margin-bottom: 1rem; display: block;
+}
+.value-card h4 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem; margin-bottom: 0.5rem; color: var(--navy);
+}
+.value-card p { color: var(--mid); font-size: 0.875rem; line-height: 1.65; }
+
+/* ─── TEAM ─── */
+.about-team { background: var(--white); }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.team-card {
+  border: 1px solid var(--light-border);
+  border-radius: 12px; padding: 2rem; text-align: center;
+}
+.team-avatar {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: var(--cream); margin: 0 auto 1rem;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem;
+  border: 2px solid var(--light-border);
+}
+.team-card h4 { font-weight: 700; font-size: 0.975rem; margin-bottom: 0.25rem; }
+.team-card .role { color: var(--rust); font-size: 0.82rem; font-weight: 600; margin-bottom: 0.5rem; }
+.team-card p { color: var(--mid); font-size: 0.85rem; line-height: 1.6; }
+
+/* ─── LICENSES ─── */
+.about-license { background: var(--navy); padding: 4rem 7%; }
+.about-license .section-title { color: var(--white); }
+.about-license .section-label { color: var(--gold); }
+
+.license-cards {
+  display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem;
+}
+.license-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(212,168,83,0.2);
+  border-radius: 10px; padding: 1.5rem 2rem;
+  flex: 1; min-width: 220px;
+}
+.license-card h4 { color: var(--gold); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem; }
+.license-card p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+}
